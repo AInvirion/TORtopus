@@ -32,7 +32,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
    ```
 3. **Add upstream remote**:
    ```bash
-   git remote add upstream https://github.com/ainvirion/[project-name].git
+   git remote add upstream https://github.com/Xpertians/TORtopus.git
    ```
 4. **Install dependencies**:
    ```bash
@@ -48,7 +48,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 ### Reporting Bugs
 
 Before creating a bug report:
-- Check the [existing issues](https://github.com/ainvirion/[project-name]/issues) to avoid duplicates
+- Check the [existing issues](https://github.com/Xpertians/TORtopus/issues) to avoid duplicates
 - Collect information about the bug (version, OS, error messages, etc.)
 
 When filing a bug report, include:

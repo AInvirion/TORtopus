@@ -34,7 +34,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Upgrade
 Existing installations can upgrade with:
 ```bash
-curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/upgrade.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/upgrade.sh | sudo bash
 ```
 
 ## [1.0.0] - 2026-01-31
@@ -65,5 +65,5 @@ curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/upgrade.sh |
 - Secure file permissions for sensitive configurations
 - Configuration backups stored in `/var/backups/tortopus/`
 
-[Unreleased]: https://github.com/AInvirion/TORtopus/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/AInvirion/TORtopus/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Xpertians/TORtopus/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/Xpertians/TORtopus/releases/tag/v1.0.0

@@ -3,7 +3,7 @@
 # TORtopus Upgrade Script
 # Upgrades an existing TORtopus installation to the latest version
 #
-# Usage: curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/upgrade.sh | sudo bash
+# Usage: curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/upgrade.sh | sudo bash
 #
 
 set -euo pipefail
@@ -16,7 +16,7 @@ BLUE='\033[0;34m'
 CYAN='\033[0;36m'
 NC='\033[0m'
 
-REPO_URL="https://raw.githubusercontent.com/AInvirion/TORtopus/main"
+REPO_URL="https://raw.githubusercontent.com/Xpertians/TORtopus/main"
 BIN_DIR="/usr/local/bin"
 BACKUP_DIR="/var/backups/tortopus"
 LOG_FILE="/var/log/tortopus/upgrade.log"
