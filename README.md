@@ -1,8 +1,8 @@
 # TORtopus
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![GitHub Issues](https://img.shields.io/github/issues/ainvirion/TORtopus.svg)](https://github.com/ainvirion/TORtopus/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/ainvirion/TORtopus.svg)](https://github.com/ainvirion/TORtopus/pulls)
+[![GitHub Issues](https://img.shields.io/github/issues/Xpertians/TORtopus.svg)](https://github.com/Xpertians/TORtopus/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/Xpertians/TORtopus.svg)](https://github.com/Xpertians/TORtopus/pulls)
 
 > Automated Ubuntu server hardening with integrated Tor proxy capabilities
 
@@ -45,7 +45,7 @@ TORtopus is an automated security hardening and proxy configuration tool for Ubu
 
 ```bash
 # Download installer
-wget https://raw.githubusercontent.com/AInvirion/TORtopus/main/install.sh
+wget https://raw.githubusercontent.com/Xpertians/TORtopus/main/install.sh
 
 # Make executable and run
 chmod +x install.sh
@@ -55,7 +55,7 @@ sudo ./install.sh
 ### Upgrading Existing Installation
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/upgrade.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/upgrade.sh | sudo bash
 ```
 
 The installer is interactive and will guide you through:

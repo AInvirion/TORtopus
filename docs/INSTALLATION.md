@@ -16,7 +16,7 @@ Complete installation instructions for TORtopus.
 
 ```bash
 # Download installer
-wget https://raw.githubusercontent.com/AInvirion/TORtopus/main/install.sh
+wget https://raw.githubusercontent.com/Xpertians/TORtopus/main/install.sh
 
 # Make executable
 chmod +x install.sh
@@ -29,7 +29,7 @@ sudo ./install.sh
 
 ```bash
 # Clone repository
-git clone https://github.com/AInvirion/TORtopus.git
+git clone https://github.com/Xpertians/TORtopus.git
 
 # Navigate to directory
 cd TORtopus
@@ -42,7 +42,7 @@ sudo ./install.sh
 
 ```bash
 # Execute directly from GitHub
-curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/install.sh | sudo bash
 ```
 
 **WARNING**: Always review scripts before running with sudo privileges.

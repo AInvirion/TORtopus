@@ -287,7 +287,7 @@ sudo systemctl restart tor
 
 ```bash
 # Upgrade to latest version (installs Privoxy as HTTP-to-SOCKS bridge)
-curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/upgrade.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/upgrade.sh | sudo bash
 
 # Or manually install Privoxy
 sudo apt install privoxy
@@ -602,7 +602,7 @@ If issues persist:
    sudo tail -200 /var/log/tortopus/install.log > install.log
    ```
 3. Check firewall: `sudo ufw status verbose > firewall.txt`
-4. Open issue: https://github.com/AInvirion/TORtopus/issues
+4. Open issue: https://github.com/Xpertians/TORtopus/issues
 
 Include:
 - Diagnostic output
