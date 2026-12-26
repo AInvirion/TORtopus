@@ -1077,7 +1077,7 @@ EOFROLLBACK
     else
         # If not available locally, download from GitHub
         if command -v curl &>/dev/null; then
-            if curl -sSL https://raw.githubusercontent.com/Xpertians/TORtopus/main/tortopus-diagnostic.sh -o "$BIN_DIR/tortopus-diagnostic" 2>/dev/null; then
+            if curl -sSL https://raw.githubusercontent.com/AInvirion/TORtopus/main/tortopus-diagnostic.sh -o "$BIN_DIR/tortopus-diagnostic" 2>/dev/null; then
                 chmod +x "$BIN_DIR/tortopus-diagnostic"
                 log "Diagnostic tool downloaded from GitHub"
             else
