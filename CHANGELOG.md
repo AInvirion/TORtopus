@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- New contributor agreement signatures are recorded through a pull request
+
 ### Planned
 - IPv6 support
 - Advanced Tor circuit configuration
